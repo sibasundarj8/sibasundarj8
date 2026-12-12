@@ -344,8 +344,8 @@ backend profile
 
 |                                                                 GeeksforGeeks                                                                  |                                                                      LeetCode                                                                       |
 |:----------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------:|
-| [![GeeksforGeeks Stats](https://geeksforgeekscard.up.railway.app/sibasundarj8?theme=dark)](https://www.geeksforgeeks.org/profile/sibasundarj8) | [![LeetCode Stats](https://leetcard.jacoblin.cool/Sibasundarj8?theme=dark&font=JetBrains%20Mono&ext=heatmap)](https://leetcode.com/u/Sibasundarj8/) |
-                                                                                                                                                |                                                                                                                                                     
+| [![GeeksforGeeks Stats](https://gfgstatscard.vercel.app/sibasundarj8?theme=dark)](https://www.geeksforgeeks.org/profile/sibasundarj8) | [![LeetCode Stats](https://leetcard.jacoblin.cool/Sibasundarj8?theme=dark&font=JetBrains%20Mono&ext=heatmap)](https://leetcode.com/u/Sibasundarj8/) |
+                                                                          
 ### LeetCode Contest Rating
 
 <p align="center">
